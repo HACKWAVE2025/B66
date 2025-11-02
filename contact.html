@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | SkillBridge</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    body {
+      margin: 0;
+      font-family: "Poppins", sans-serif;
+      background: linear-gradient(to bottom right, #008ecf, #0077b6);
+      color: white;
+      text-align: center;
+    }
+
+    /* Navbar */
+    .navbar {
+      background-color: #0a1a2f;
+      padding: 15px 50px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .navbar h1 {
+      color: #5efcc5;
+      font-size: 1.8rem;
+      margin: 0;
+    }
+    .nav-links a {
+      color: #5efcc5;
+      text-decoration: none;
+      margin: 0 15px;
+      font-size: 1.1rem;
+      transition: color 0.3s;
+    }
+    .nav-links a:hover {
+      color: white;
+    }
+
+    /* Contact Page */
+    .contact-page {
+      margin-top: 80px;
+      max-width: 700px;
+      background: rgba(255, 255, 255, 0.1);
+      padding: 40px;
+      border-radius: 20px;
+      box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .contact-page h2 {
+      font-size: 2.5rem;
+      color: #fff;
+    }
+
+    .contact-page p {
+      font-size: 1.1rem;
+      color: #e3f2fd;
+    }
+
+    .helpline {
+      margin: 30px 0;
+      background-color: rgba(0, 0, 0, 0.2);
+      padding: 20px;
+      border-radius: 15px;
+    }
+
+    .helpline h3 {
+      color: #5efcc5;
+    }
+
+    .helpline a {
+      color: #5efcc5;
+      text-decoration: none;
+    }
+
+    .contact-form {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      margin-top: 25px;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+      padding: 12px;
+      border: none;
+      border-radius: 8px;
+      font-size: 1rem;
+      outline: none;
+    }
+
+    .contact-form button {
+      background-color: transparent;
+      border: 2px solid #5efcc5;
+      color: #fff;
+      padding: 10px 20px;
+      border-radius: 25px;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .contact-form button:hover {
+      background-color: #5efcc5;
+      color: #0a1a2f;
+    }
+
+    .back-btn {
+      display: inline-block;
+      margin-top: 20px;
+      color: #5efcc5;
+      text-decoration: none;
+      border: 1px solid #5efcc5;
+      padding: 8px 15px;
+      border-radius: 20px;
+      transition: 0.3s;
+    }
+
+    .back-btn:hover {
+      background-color: #5efcc5;
+      color: #0a1a2f;
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <div class="navbar">
+    <h1>SkillBridge</h1>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="login.html">Login</a>
+      <a href="signup.html">Sign Up</a>
+      <a href="profile.html">Profile</a>
+    </div>
+  </div>
+
+  <!-- Contact Section -->
+  <div class="contact-page">
+    <h2>Get in Touch</h2>
+    <p>We’d love to hear from you! Drop us a message below. For urgent issues, contact our helpline directly.</p>
+
+    <div class="helpline">
+      <h3>Helpline</h3>
+      <p>If you face any errors, drawbacks, or urgent problems, call us at: <strong>+1-800-123-4567</strong></p>
+      <p>Or email us at: <a href="mailto:help@skillbridge.com">help@skillbridge.com</a></p>
+    </div>
+
+    <form class="contact-form" action="mailto:help@skillbridge.com" method="POST" enctype="text/plain">
+      <input type="text" name="name" placeholder="Your Name" required />
+      <input type="email" name="email" placeholder="Your Email" required />
+      <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+
+    <a href="index.html" class="back-btn">← Back to Home</a>
+  </div>
+</body>
+</html>

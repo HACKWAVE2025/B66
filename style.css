@@ -1,0 +1,254 @@
+/* Reset and base */
+body {
+margin: 0;
+font-family: 'Poppins', sans-serif;
+background: linear-gradient(135deg, #f9fbfd, #e3f2fd);
+color: #222;
+scroll-behavior: smooth;
+}
+
+/* Navigation */
+header {
+background-color: #0a192f;
+color: #ffffff;
+position: sticky;
+top: 0;
+z-index: 100;
+box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+}
+
+nav {
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 15px 50px;
+}
+
+.logo {
+font-size: 26px;
+font-weight: 700;
+letter-spacing: 1px;
+color: #64ffda;
+}
+
+nav ul {
+display: flex;
+gap: 25px;
+list-style: none;
+margin: 0;
+}
+
+nav ul li a {
+color: #64ffda;
+text-decoration: none;
+font-weight: 500;
+transition: color 0.3s ease;
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+color: #64ffda;
+}
+
+/* Hero */
+.hero {
+text-align: center;
+padding: 120px 20px;
+background: linear-gradient(135deg, #0077b6, #00b4d8);
+color: #0b0000;
+}
+
+.hero h1 {
+font-size: 60px;
+margin-bottom: 15px;
+font-weight: 700;
+}
+
+.hero p {
+font-size: 22px;
+margin-bottom: 30px;
+color: #000d0e;
+}
+
+.hero button {
+padding: 14px 30px;
+border: 2px solid #646464;
+border-radius: 30px;
+font-weight: 600;
+background-color: transparent;
+color: #ffffff;
+cursor: pointer;
+transition: 0.3s;
+}
+
+.hero button:hover {
+background-color: #64ffda;
+color: #0a192f;
+}
+
+/* Features */
+.features {
+padding: 80px 40px;
+background: #f7fbff;
+}
+
+.feature-grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+gap: 30px;
+}
+
+.feature-card {
+background-color: #ffffff;
+border: 1.5px solid #cfd8dc;
+border-radius: 15px;
+box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+padding: 40px 20px;
+text-align: center;
+font-size: 18px;
+font-weight: 500;
+transition: all 0.4s ease;
+opacity: 0;
+transform: translateY(50px);
+}
+
+.feature-card.visible {
+opacity: 1;
+transform: translateY(0);
+}
+
+.feature-card:hover {
+transform: scale(1.05);
+border-color: #0077b6;
+box-shadow: 0 6px 20px rgba(0, 119, 182, 0.2);
+}
+
+/* Scroll to top */
+#scrollTopBtn {
+display: none;
+position: fixed;
+bottom: 30px;
+right: 30px;
+border: none;
+outline: none;
+background-color: #0077b6;
+color: white;
+cursor: pointer;
+padding: 12px 18px;
+border-radius: 50%;
+font-size: 18px;
+transition: background-color 0.3s, transform 0.3s;
+}
+
+#scrollTopBtn:hover {
+background-color: #023e8a;
+transform: scale(1.1);
+}
+
+/* Contact Page */
+.contact-page {
+text-align: center;
+padding: 80px 20px;
+background-color: #f1f9ff;
+}
+
+.contact-page h2 {
+color: #0077b6;
+font-size: 36px;
+}
+
+.contact-form {
+margin-top: 30px;
+display: flex;
+flex-direction: column;
+align-items: center;
+gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+width: 80%;
+max-width: 500px;
+padding: 12px;
+border: 1.5px solid #cfd8dc;
+border-radius: 8px;
+font-size: 16px;
+}
+
+.contact-form button {
+padding: 12px 24px;
+background-color: #0077b6;
+color: white;
+border: none;
+border-radius: 6px;
+font-weight: 500;
+cursor: pointer;
+transition: 0.3s;
+}
+
+.contact-form button:hover {
+background-color: #023e8a;
+}
+
+.back-btn {
+display: inline-block;
+margin-top: 30px;
+text-decoration: none;
+color: #0077b6;
+font-weight: 500;
+}
+.gamified {
+  background: linear-gradient(135deg, #ffd700, #b22222);
+  color: white;
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.challenge-cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.challenge-card {
+  background: rgba(0,0,0,0.2);
+  border-radius: 15px;
+  padding: 20px;
+  width: 250px;
+  transition: transform 0.3s, box-shadow 0.3s;
+  text-align: center;
+}
+
+.challenge-card:hover { transform: translateY(-5px); }
+
+.icon { font-size: 2.5rem; margin-bottom: 10px; }
+.progress-bar { background: rgba(255,255,255,0.3); height: 12px; border-radius: 10px; margin-bottom: 10px; overflow: hidden; }
+.progress { background: #ff4500; height:100%; width:0%; border-radius:10px; transition: width 0.5s ease; }
+
+.points { margin-bottom: 10px; font-weight: bold; }
+.badge { font-size:1.2rem; color:#ffd700; height:24px; margin-bottom:10px; opacity:0; transition:opacity 0.3s; }
+
+.start-btn {
+  background-color: #8b0000;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.start-btn:hover { background-color: #ff4500; }
+/* Logo styling */
+.logo {
+    display: flex;
+    align-items: center;
+    font-size: 1.5rem;
+    font-weight: bold;
+    gap: 10px; /* space between logo and text */
+}
+
+.site-logo {
+    width: 40px;  /* adjust size as needed */
+    height: 40px;
+    object-fit: contain;
+}

@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Internship Opportunities | SkillBridge</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+      background: #0b1a2a;
+      margin: 0;
+      color: #fff;
+    }
+
+    /* Header */
+    header {
+      background: #0b1a2a;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+    }
+
+    header a {
+      text-decoration: none;
+      color: #66f2c4;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    header a:hover {
+      color: #fff;
+    }
+
+    /* Hero Section */
+    .hero {
+      text-align: center;
+      padding: 80px 20px;
+      background: linear-gradient(135deg, #0090d9, #00a8e8);
+      color: #fff;
+    }
+
+    .hero h1 {
+      font-size: 2.8rem;
+      margin-bottom: 10px;
+      font-weight: 700;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      margin-bottom: 25px;
+    }
+
+    .hero-buttons button {
+      background: transparent;
+      color: #fff;
+      border: 2px solid #fff;
+      padding: 12px 28px;
+      margin: 10px;
+      border-radius: 30px;
+      cursor: pointer;
+      font-weight: 600;
+      transition: all 0.3s ease;
+    }
+
+    .hero-buttons button:hover {
+      background: #66f2c4;
+      color: #0b1a2a;
+      border-color: #66f2c4;
+    }
+
+    /* Filter Bar */
+    .filter-bar {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      flex-wrap: wrap;
+      margin: 40px 0 20px;
+    }
+
+    .filter-btn {
+      padding: 10px 18px;
+      border: 2px solid #66f2c4;
+      background: transparent;
+      color: #66f2c4;
+      border-radius: 25px;
+      cursor: pointer;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    .filter-btn:hover,
+    .filter-btn.active {
+      background: #66f2c4;
+      color: #0b1a2a;
+    }
+
+    /* Internship Cards */
+    .internship-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+      padding: 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .card {
+      background: #11263b;
+      border-radius: 15px;
+      padding: 25px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card h3 {
+      color: #66f2c4;
+      margin-bottom: 8px;
+    }
+
+    .apply-btn {
+      display: inline-block;
+      background: #66f2c4;
+      color: #0b1a2a;
+      text-decoration: none;
+      padding: 10px 18px;
+      border-radius: 8px;
+      margin-top: 10px;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    .apply-btn:hover {
+      background: #fff;
+      color: #0b1a2a;
+    }
+
+    /* Floating Post Button */
+    .post-btn {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #66f2c4;
+      color: #0b1a2a;
+      border: none;
+      padding: 12px 20px;
+      border-radius: 50px;
+      font-size: 1rem;
+      cursor: pointer;
+      font-weight: 600;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+      transition: 0.3s;
+    }
+
+    .post-btn:hover {
+      background: #fff;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <a href="index.html">← Back to SkillBridge</a>
+  </header>
+
+  <section class="hero">
+    <h1>Your <span style="color:#66f2c4;">Future</span> Starts Here</h1>
+    <p>Find internships that match your skills and career goals.</p>
+    <div class="hero-buttons">
+      <button>Find Internships</button>
+      <button>Post Internships</button>
+    </div>
+  </section>
+
+  <div class="filter-bar">
+    <button class="filter-btn active">All</button>
+    <button class="filter-btn">Software Development</button>
+    <button class="filter-btn">Marketing</button>
+    <button class="filter-btn">Finance</button>
+    <button class="filter-btn">Operations</button>
+    <button class="filter-btn">Human Resources</button>
+  </div>
+
+  <div class="internship-list">
+    <div class="card">
+      <h3>SDE Frontend Internship</h3>
+      <p><b>Company:</b> Upstox</p>
+      <p><b>Location:</b> Remote</p>
+      <a href="#" class="apply-btn">Apply Now</a>
+    </div>
+    <div class="card">
+      <h3>AI Developer Internship</h3>
+      <p><b>Company:</b> Smaran AI</p>
+      <p><b>Location:</b> Work from Home</p>
+      <a href="#" class="apply-btn">Apply Now</a>
+    </div>
+    <div class="card">
+      <h3>HR Internship</h3>
+      <p><b>Company:</b> Sai Sudh Foundation</p>
+      <p><b>Location:</b> Hybrid</p>
+      <a href="#" class="apply-btn">Apply Now</a>
+    </div>
+  </div>
+
+  <button class="post-btn">+ Post Internship</button>
+
+</body>
+</html>

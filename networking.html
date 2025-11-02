@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Professional Networking</title>
+  <link rel="stylesheet" href="networking.css">
+</head>
+<body>
+
+  <!-- Back Button -->
+  <button class="back-button" id="backButton">Back</button>
+
+  <div class="app-container">
+
+    <!-- GitHub -->
+    <div class="app-box">
+      <img src="https://cdn-icons-png.flaticon.com/512/25/25231.png" alt="GitHub Logo">
+      <p>GitHub</p>
+      <div class="input-area">
+        <input type="text" id="githubInput" placeholder="Enter your GitHub profile link">
+        <button class="save-btn" onclick="saveProfile('github')">Save</button>
+        <button class="open-btn" onclick="openOfficialSite('github')">Open</button>
+      </div>
+    </div>
+
+    <!-- LinkedIn -->
+    <div class="app-box">
+      <img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" alt="LinkedIn Logo">
+      <p>LinkedIn</p>
+      <div class="input-area">
+        <input type="text" id="linkedinInput" placeholder="Enter your LinkedIn profile link">
+        <button class="save-btn" onclick="saveProfile('linkedin')">Save</button>
+        <button class="open-btn" onclick="openOfficialSite('linkedin')">Open</button>
+      </div>
+    </div>
+
+    <!-- Xing -->
+    <div class="app-box">
+      <img src="https://cdn-icons-png.flaticon.com/512/5968/5968953.png" alt="Xing Logo">
+      <p>Xing</p>
+      <div class="input-area">
+        <input type="text" id="xingInput" placeholder="Enter your Xing profile link">
+        <button class="save-btn" onclick="saveProfile('xing')">Save</button>
+        <button class="open-btn" onclick="openOfficialSite('xing')">Open</button>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="networking.js"></script>
+</body>
+</html>

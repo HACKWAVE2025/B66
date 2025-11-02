@@ -1,0 +1,124 @@
+/* ===== Base Styles ===== */
+body {
+  font-family: Arial, sans-serif;
+  background: #eef2f7;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 30px auto;
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+.form-section {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+input, textarea, select, button {
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+button {
+  background: #0078ff;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #005fcc;
+}
+
+.resume-preview {
+  margin-top: 10px;
+  padding: 20px;
+  border-radius: 8px;
+  background: #fafafa;
+  min-height: 200px;
+  cursor: pointer;
+}
+
+/* Multi-preview layout */
+.multi-preview {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+
+.preview-column {
+  flex: 1;
+  min-width: 250px;
+}
+
+/* Highlight selected preview */
+.preview-selected {
+  border: 3px solid #ffffff;
+  box-shadow: 0 0 10px rgba(255,152,0,0.5);
+}
+
+/* ===== Template Styles ===== */
+
+/* --- Professional --- */
+.resume.professional {
+  font-family: "Times New Roman", serif;
+  background: #fff;
+  border: 2px solid #005fcc;
+  padding: 20px;
+  border-radius: 8px;
+}
+.resume.professional h1 {
+  color: #005fcc;
+  border-bottom: 2px solid #ccc;
+}
+.resume.professional h2 {
+  color: #005fcc;
+  margin-top: 15px;
+}
+
+/* --- Modern --- */
+.resume.modern {
+  font-family: 'Poppins', sans-serif;
+  background: #f9faff;
+  color: #333;
+  border-left: 5px solid #0078ff;
+  padding: 20px;
+  border-radius: 8px;
+}
+.resume.modern h1 {
+  color: #0078ff;
+}
+.resume.modern h2 {
+  color: #444;
+}
+
+/* --- Creative --- */
+.resume.creative {
+  font-family: 'Montserrat', sans-serif;
+  background: linear-gradient(135deg, #ffe6f0, #e6f7ff);
+  color: #111;
+  padding: 20px;
+  border-radius: 12px;
+}
+.resume.creative h1 {
+  color: #e91e63;
+  text-shadow: 1px 1px 2px #fff;
+}
+.resume.creative h2 {
+  color: #0078ff;
+}
+.resume.creative ul li {
+  background: #fff;
+  margin: 4px 0;
+  padding: 4px 6px;
+  border-radius: 4px;
+}

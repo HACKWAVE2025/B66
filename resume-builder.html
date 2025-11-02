@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume Builder | SkillBridge</title>
+  <link rel="stylesheet" href="css/resume-builder.css">
+  <style>
+    /* Global styles */
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      background: linear-gradient(135deg, #00aaff, #0077cc);
+      color: #fff;
+    }
+
+    /* Navbar */
+    nav {
+      background-color: #001f3f;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 50px;
+    }
+
+    nav .logo {
+      color: #00ffaa;
+      font-size: 1.5em;
+      font-weight: bold;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 25px;
+      margin: 0;
+      padding: 0;
+    }
+
+    nav ul li a {
+      color: #00ffaa;
+      text-decoration: none;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: #fff;
+    }
+
+    /* Section */
+    #resume-builder {
+      padding: 50px;
+      text-align: center;
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 15px;
+      max-width: 1000px;
+      margin: 60px auto;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    }
+
+    #resume-builder h2 {
+      font-size: 2.5em;
+      color: #fff;
+      margin-bottom: 20px;
+    }
+
+    .form-section {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      background: rgba(255,255,255,0.1);
+      padding: 30px;
+      border-radius: 10px;
+    }
+
+    label {
+      text-align: left;
+      color: #fff;
+      font-weight: 500;
+    }
+
+    input, textarea, select {
+      padding: 10px;
+      border: none;
+      border-radius: 5px;
+      outline: none;
+      background: #f8f9fa;
+      color: #333;
+      font-size: 1em;
+    }
+
+    button {
+      margin-top: 15px;
+      padding: 10px 15px;
+      border: 2px solid #00ffaa;
+      background: transparent;
+      color: #00ffaa;
+      border-radius: 8px;
+      font-size: 1em;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #00ffaa;
+      color: #001f3f;
+    }
+
+    #rb-clearBtn {
+      background: #e74c3c;
+      border-color: #e74c3c;
+      color: white;
+    }
+
+    #rb-clearBtn:hover {
+      background: white;
+      color: #e74c3c;
+    }
+
+    .multi-preview {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      margin-top: 30px;
+      gap: 20px;
+    }
+
+    .preview-column {
+      flex: 1;
+      min-width: 300px;
+      background: white;
+      border-radius: 10px;
+      padding: 20px;
+      color: #333;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .preview-column h3 {
+      color: #0077cc;
+      text-align: center;
+    }
+
+    /* Back Button */
+    .back-btn {
+      display: inline-block;
+      margin-top: 25px;
+      padding: 10px 18px;
+      background: transparent;
+      border: 2px solid #fff;
+      border-radius: 8px;
+      color: #fff;
+      text-decoration: none;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    .back-btn:hover {
+      background: #fff;
+      color: #0077cc;
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="logo">SkillBridge</div>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="login.html">Login</a></li>
+      <li><a href="signup.html">Sign Up</a></li>
+      <li><a href="profile.html">Profile</a></li>
+    </ul>
+  </nav>
+
+  <section id="resume-builder">
+    <h2>Resume Builder</h2>
+
+    <div class="form-section">
+      <label>Full Name:</label>
+      <input type="text" id="rb-name">
+
+      <label>Email:</label>
+      <input type="email" id="rb-email">
+
+      <label>Phone:</label>
+      <input type="text" id="rb-phone">
+
+      <label>Summary:</label>
+      <textarea id="rb-summary"></textarea>
+
+      <label>Education:</label>
+      <textarea id="rb-education"></textarea>
+
+      <label>Experience:</label>
+      <textarea id="rb-experience"></textarea>
+
+      <label>Projects:</label>
+      <textarea id="rb-projects"></textarea>
+
+      <label>Skills (comma separated):</label>
+      <input type="text" id="rb-skills">
+
+      <label>Select Template:</label>
+      <select id="rb-templateSelect">
+        <option value="professional">Professional</option>
+        <option value="modern">Modern</option>
+        <option value="creative">Creative</option>
+      </select>
+
+      <button id="rb-generateBtn">Generate Resume</button>
+      <button id="rb-downloadBtn">Download PDF</button>
+      <button id="rb-clearBtn">Clear Resume</button>
+    </div>
+
+    <div class="multi-preview">
+      <div class="preview-column">
+        <h3>Professional</h3>
+        <div id="rb-previewProfessional" class="resume-preview preview-selected"></div>
+      </div>
+      <div class="preview-column">
+        <h3>Modern</h3>
+        <div id="rb-previewModern" class="resume-preview"></div>
+      </div>
+      <div class="preview-column">
+        <h3>Creative</h3>
+        <div id="rb-previewCreative" class="resume-preview"></div>
+      </div>
+    </div>
+
+    <!-- ✅ Back to Home Button -->
+    <a href="index.html" class="back-btn">← Back to Home</a>
+
+  </section>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+  <script src="js/resume-builder.js"></script>
+</body>
+</html>

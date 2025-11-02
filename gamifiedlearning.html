@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gamified Challenges | SkillBridge</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #00aaff, #0077cc);
+      color: #fff;
+    }
+
+    /* Navbar */
+    nav {
+      background-color: #001f3f;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 50px;
+    }
+
+    .logo {
+      color: #00ffaa;
+      font-size: 1.5em;
+      font-weight: bold;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 25px;
+      margin: 0;
+      padding: 0;
+    }
+
+    nav ul li a {
+      color: #00ffaa;
+      text-decoration: none;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    nav ul li a:hover, .active {
+      color: #fff;
+    }
+
+    .login-btn {
+      padding: 8px 15px;
+      border: 2px solid #00ffaa;
+      border-radius: 8px;
+      color: #00ffaa;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .login-btn:hover {
+      background: #00ffaa;
+      color: #001f3f;
+    }
+
+    /* Section */
+    #challenges {
+      max-width: 1100px;
+      margin: auto;
+      padding: 60px 20px;
+      text-align: center;
+      background: rgba(255, 255, 255, 0.12);
+      border-radius: 15px;
+      margin-top: 50px;
+    }
+
+    h2 {
+      font-size: 2.5em;
+      margin-bottom: 10px;
+    }
+
+    .challenge-cards {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 25px;
+      margin-top: 40px;
+      justify-content: center;
+    }
+
+    .challenge-card {
+      background: #ffffff;
+      color: #222;
+      width: 300px;
+      padding: 25px;
+      border-radius: 15px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+      text-align: center;
+      transition: transform 0.3s;
+    }
+
+    .challenge-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .icon {
+      font-size: 50px;
+      margin-bottom: 10px;
+    }
+
+    .progress-bar {
+      background: #ddd;
+      border-radius: 20px;
+      margin-top: 12px;
+      height: 10px;
+      width: 100%;
+      overflow: hidden;
+    }
+
+    .progress {
+      background: #0077cc;
+      height: 100%;
+      width: 0%;
+      transition: 0.4s;
+    }
+
+    .badge {
+      margin-top: 10px;
+      font-size: 1.2em;
+      color: #0077cc;
+      opacity: 0;
+      transition: 0.4s;
+    }
+
+    .start-btn {
+      margin-top: 18px;
+      padding: 8px 15px;
+      border: 2px solid #0077cc;
+      background: transparent;
+      border-radius: 10px;
+      font-weight: 600;
+      cursor: pointer;
+      color: #0077cc;
+      transition: 0.3s;
+    }
+
+    .start-btn:hover {
+      background: #0077cc;
+      color: white;
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav>
+    <div class="logo">SkillBridge</div>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a class="active" href="#challenges">Challenges</a></li>
+    </ul>
+    <a href="login.html" class="login-btn">Login / Signup</a>
+  </nav>
+
+  <!-- GAMIFIED CHALLENGES -->
+  <section id="challenges">
+    <h2>🏆 Gamified Learning Challenges</h2>
+    <p>Engage in interactive challenges about Indian history and heritage!</p>
+
+    <div class="challenge-cards">
+
+      <div class="challenge-card">
+        <div class="icon">🕵‍♂</div>
+        <h3>Civilizational Detective</h3>
+        <p>Solve mysteries by analyzing clues from ancient civilizations.</p>
+        <div class="progress-bar"><div class="progress"></div></div>
+        <p>Points: <span class="point-count">0</span></p>
+        <div class="badge"></div>
+        <button class="start-btn">Start Challenge</button>
+      </div>
+
+      <div class="challenge-card">
+        <div class="icon">🃏</div>
+        <h3>Myth vs. Reality</h3>
+        <p>Debunk myths about Indian history through fun matching games.</p>
+        <div class="progress-bar"><div class="progress"></div></div>
+        <p>Points: <span class="point-count">0</span></p>
+        <div class="badge"></div>
+        <button class="start-btn">Start Challenge</button>
+      </div>
+
+      <div class="challenge-card">
+        <div class="icon">❓</div>
+        <h3>Heritage Quiz Royale</h3>
+        <p>Test your knowledge with timed quizzes and earn points!</p>
+        <div class="progress-bar"><div class="progress"></div></div>
+        <p>Points: <span class="point-count">0</span></p>
+        <div class="badge"></div>
+        <button class="start-btn">Start Challenge</button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Confetti & Challenge Logic -->
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti"></script>
+  <script>
+    document.querySelectorAll(".start-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const card = btn.parentElement;
+        const progressBar = card.querySelector(".progress");
+        const pointCounter = card.querySelector(".point-count");
+        const badge = card.querySelector(".badge");
+
+        confetti({ particleCount: 100, spread: 70, origin: { y: 0.6 } });
+
+        let currentProgress = parseInt(progressBar.style.width) || 0;
+        let newProgress = Math.min(currentProgress + 20, 100);
+        progressBar.style.width = newProgress + "%";
+
+        pointCounter.textContent = parseInt(pointCounter.textContent) + 10;
+
+        if (newProgress >= 50 && newProgress < 100) badge.textContent = "🏅 Halfway Badge!";
+        else if (newProgress === 100) badge.textContent = "🎖 Completed!";
+        badge.style.opacity = 1;
+      });
+    });
+  </script>
+
+</body>
+</html>

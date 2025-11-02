@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mentoring | SkillBridge</title>
+  <link rel="stylesheet" href="mentoring.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="logo">SkillBridge</div>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="#mentoring" class="active">Mentoring</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="#">Login</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="mentoring-hero">
+    <h1>Empowering Through Mentorship</h1>
+    <p>Connect with experienced professionals and accelerate your growth.</p>
+    <div class="hero-buttons">
+      <button class="btn-primary" onclick="scrollToMentors()">Find a Mentor</button>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about-mentoring">
+    <h2>Why Mentoring Matters</h2>
+    <p>Our mentoring program bridges the gap between learning and real-world success.
+       Gain insights from industry experts who guide you through challenges, 
+       skill development, and career decisions.</p>
+  </section>
+
+  <!-- How It Works -->
+  <section class="how-it-works">
+    <h2>How It Works</h2>
+    <div class="steps">
+      <div class="step">
+        <div class="icon">🔍</div>
+        <h3>Find</h3>
+        <p>Browse through mentors based on your interests and goals.</p>
+      </div>
+      <div class="step">
+        <div class="icon">💬</div>
+        <h3>Connect</h3>
+        <p>Schedule sessions and discuss your learning journey.</p>
+      </div>
+      <div class="step">
+        <div class="icon">🚀</div>
+        <h3>Grow</h3>
+        <p>Receive feedback and accelerate your personal & professional growth.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Mentor Section + Query Section -->
+  <section class="mentor-section-container">
+    <section id="mentors" class="mentor-section">
+      <h2>Our Top Mentors</h2>
+      <div class="mentor-grid">
+        <div class="mentor-card">
+          <img src="mentor1.jpg" alt="Mentor 1">
+          <h3>Priya Sharma</h3>
+          <p>Data Scientist | Google</p>
+          <button class="connect-btn">Connect</button>
+        </div>
+        <div class="mentor-card">
+          <img src="mentor2.jpg" alt="Mentor 2">
+          <h3>Rahul Verma</h3>
+          <p>Full Stack Developer | Microsoft</p>
+          <button class="connect-btn">Connect</button>
+        </div>
+        <div class="mentor-card">
+          <img src="mentor3.jpg" alt="Mentor 3">
+          <h3>Ananya Patel</h3>
+          <p>UI/UX Designer | Adobe</p>
+          <button class="connect-btn">Connect</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Query Section -->
+    <aside class="query-section">
+      <h3>Ask Your Doubts</h3>
+      <div id="chat-box">
+        <div class="chat-message bot">Hello! How can I help you?</div>
+      </div>
+      <div class="chat-input">
+        <input type="text" id="user-input" placeholder="Type your question...">
+        <button id="send-btn">Send</button>
+      </div>
+    </aside>
+  </section>
+
+  <!-- Call to Action -->
+  <section class="join-section">
+    <h2>Ready to Start Your Mentorship Journey?</h2>
+    <button class="btn-primary" onclick="scrollToMentors()">Find a Mentor</button>
+  </section>
+
+  <footer>
+    <p>© 2025 SkillBridge | Bridging Skills to Success</p>
+  </footer>
+
+  <button id="scrollTopBtn" title="Go to top">↑</button>
+  <script src="mentoring.js"></script>
+</body>
+</html>

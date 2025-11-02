@@ -1,0 +1,99 @@
+/* General Reset */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: #f9fbfd;
+  color: #0a192f;
+}
+
+/* Header */
+header {
+  background-color: #0a192f;
+  color: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 50px;
+}
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+nav a {
+  color: #64ffda;
+  text-decoration: none;
+}
+nav a:hover { color: #fff; }
+
+/* Hero Section */
+.mentoring-hero {
+  text-align: center;
+  background: linear-gradient(135deg, #0077b6, #00b4d8);
+  color: #fff;
+  padding: 120px 20px;
+}
+.hero-buttons button {
+  padding: 12px 28px;
+  border-radius: 25px;
+  cursor: pointer;
+  border: none;
+  background-color: #64ffda;
+  color: #0a192f;
+}
+
+/* About Section */
+.about-mentoring { text-align: center; padding: 60px 20px; max-width: 900px; margin: auto; }
+.about-mentoring h2 { color: #0077b6; }
+
+/* How It Works */
+.how-it-works { background-color: #e3f2fd; padding: 60px 30px; text-align: center; }
+.steps { display: flex; justify-content: center; flex-wrap: wrap; gap: 40px; margin-top: 30px; }
+.step { background: #fff; padding: 30px; border-radius: 15px; width: 250px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
+.icon { font-size: 40px; margin-bottom: 10px; }
+
+/* Mentor + Query Section */
+.mentor-section-container {
+  display: flex;
+  gap: 30px;
+  padding: 80px 40px;
+}
+.mentor-section { flex: 3; }
+.mentor-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px; margin-top: 30px; }
+.mentor-card { background-color: #fff; border-radius: 15px; padding: 25px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); text-align: center; transition: transform 0.3s; }
+.mentor-card img { width: 100px; height: 100px; border-radius: 50%; object-fit: cover; }
+.mentor-card button { background-color: #0077b6; color: #fff; padding: 8px 20px; border-radius: 5px; border: none; cursor: pointer; }
+.mentor-card:hover { transform: translateY(-8px); }
+
+/* Query Section */
+.query-section {
+  flex: 1;
+  background-color: #fff;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 120px;
+  display: flex;
+  flex-direction: column;
+  height: 500px;
+}
+#chat-box { flex: 1; overflow-y: auto; border: 1px solid #cfd8dc; border-radius: 10px; padding: 10px; margin-bottom: 10px; background-color: #f1f9ff; }
+.chat-message { margin: 8px 0; padding: 8px 12px; border-radius: 15px; max-width: 80%; word-wrap: break-word; }
+.chat-message.user { background-color: #64ffda; color: #0a192f; align-self: flex-end; }
+.chat-message.bot { background-color: #e0e0e0; align-self: flex-start; }
+.chat-input { display: flex; gap: 8px; }
+.chat-input input { flex: 1; padding: 10px; border-radius: 15px; border: 1.5px solid #cfd8dc; }
+.chat-input button { padding: 10px 20px; border-radius: 15px; border: none; background-color: #0077b6; color: #fff; cursor: pointer; }
+.chat-input button:hover { background-color: #023e8a; }
+
+/* Join Section */
+.join-section { text-align: center; padding: 60px 20px; background-color: #f1f9ff; }
+
+/* Footer */
+footer { text-align: center; background: #0a192f; color: white; padding: 15px 0; }

@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SkillBridge | Idea Pitching Portal</title>
+  <link rel="stylesheet" href="idea-style.css" />
+  <style>
+    /* Navbar */
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #0099cc, #007bb5);
+      color: #fff;
+    }
+
+    .navbar {
+      background-color: #081b29;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 80px;
+    }
+
+    .navbar .logo {
+      color: #4ef3c3;
+      font-size: 28px;
+      font-weight: bold;
+    }
+
+    .navbar nav a {
+      color: #4ef3c3;
+      text-decoration: none;
+      margin-left: 25px;
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+
+    .navbar nav a:hover {
+      color: white;
+    }
+
+    /* Idea Section */
+    .idea-container {
+      text-align: center;
+      padding: 80px 20px;
+      background: linear-gradient(135deg, #0099cc, #00b4db);
+      min-height: 100vh;
+    }
+
+    .content-box {
+      background: rgba(255, 255, 255, 0.9);
+      border-radius: 12px;
+      padding: 40px;
+      max-width: 700px;
+      margin: 0 auto;
+      color: #000;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    }
+
+    .content-box h2 {
+      color: #081b29;
+      font-size: 28px;
+      margin-bottom: 10px;
+    }
+
+    .intro {
+      color: #333;
+      font-size: 16px;
+      margin-bottom: 30px;
+    }
+
+    .idea-form .form-group {
+      text-align: left;
+      margin-bottom: 20px;
+    }
+
+    .idea-form label {
+      font-weight: 600;
+      display: block;
+      margin-bottom: 5px;
+    }
+
+    .idea-form input,
+    .idea-form select,
+    .idea-form textarea {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #bbb;
+      border-radius: 6px;
+      font-size: 14px;
+    }
+
+    .submit-btn {
+      background-color: #081b29;
+      color: #4ef3c3;
+      padding: 10px 25px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 16px;
+      font-weight: 600;
+      transition: all 0.3s ease;
+    }
+
+    .submit-btn:hover {
+      background-color: #0a2234;
+      color: white;
+    }
+
+    .view-btn {
+      background: #4ef3c3;
+      color: #081b29;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 6px;
+      margin-top: 20px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .back-btn {
+      display: inline-block;
+      margin-top: 25px;
+      text-decoration: none;
+      color: #081b29;
+      font-weight: 600;
+    }
+
+    .footer {
+      background-color: #081b29;
+      text-align: center;
+      color: #4ef3c3;
+      padding: 15px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="logo">SkillBridge</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="#">Features</a>
+      <a href="#">About</a>
+      <a href="#">Contact</a>
+      <a href="#">Login</a>
+      <a href="#">Sign Up</a>
+      <a href="#">Profile</a>
+    </nav>
+  </header>
+
+  <!-- Idea Pitching Section -->
+  <section class="idea-container">
+    <div class="content-box">
+      <h2>Student Idea Pitching Portal</h2>
+      <p class="intro">Pitch your innovative startup ideas and let companies discover your creativity and potential.</p>
+
+      <form class="idea-form" id="ideaForm">
+        <div class="form-group">
+          <label for="title">Startup Idea Title</label>
+          <input type="text" id="title" placeholder="Enter your idea title" required />
+        </div>
+
+        <div class="form-group">
+          <label for="category">Category</label>
+          <select id="category" required>
+            <option value="">Select Category</option>
+            <option>Technology</option>
+            <option>Health</option>
+            <option>Education</option>
+            <option>Finance</option>
+            <option>Social Impact</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="description">Description</label>
+          <textarea id="description" rows="5" placeholder="Describe your idea..." required></textarea>
+        </div>
+
+        <div class="form-group">
+          <label for="file">Attach Supporting Document (Optional)</label>
+          <input type="file" id="file" accept=".pdf,.ppt,.docx" />
+        </div>
+
+        <button type="submit" class="submit-btn">Submit Idea</button>
+      </form>
+
+      <button class="view-btn" id="viewIdeasBtn">View Submitted Ideas (For Companies)</button>
+      <div class="idea-list hidden" id="ideaList"></div>
+
+      <a href="index.html" class="back-btn">← Back to SkillBridge Portal</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>© 2025 SkillBridge | Bridging Skills to Success</p>
+  </footer>
+</body>
+</html>
